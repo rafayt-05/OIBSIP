@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/web_dev_L1_portfolio.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#">MyPortfolio</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <img src="assets/avatar.svg" alt="Avatar — John Doe" class="avatar">
+        <h1>John Doe</h1>
+        <p class="title">Frontend Developer</p>
+        <p class="hero-intro">I create clean, responsive websites focused on performance and user experience.</p>
+        <a class="btn" href="#projects">See my work</a>
+      </div>
+      <div class="hero-right">
+        <!-- decorative or future photo area -->
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About Me</h2>
+      <p>I’m a frontend developer with a passion for building accessible and responsive interfaces. I enjoy learning new technologies and turning ideas into polished products.</p>
+    </section>
+
+    <section id="skills" class="skills container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Git</div>
+        <div class="skill">React (optional)</div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Personal Portfolio</h3>
+          <p>A responsive personal portfolio built with HTML5 and CSS3. Focuses on accessibility and responsive layouts.</p>
+          <a class="link" href="https://github.com/yourusername/portfolio" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Todo App</h3>
+          <p>A lightweight todo application demonstrating DOM manipulation and localStorage usage.</p>
+          <a class="link" href="https://github.com/yourusername/todo-app" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+
+      <form id="contact-form" action="https://formspree.io/f/{your_form_id}" method="POST" novalidate>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required placeholder="Your name">
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required placeholder="Write a short message"></textarea>
+
+        <button class="btn" type="submit">Send message</button>
+        <div id="form-status" role="status" aria-live="polite" class="form-status" hidden></div>
+      </form>
+
+      <div class="contact-details">
+        <p><strong>Email:</strong> <a href="mailto:john.doe@example.com">john.doe@example.com</a></p>
+        <p class="socials">
+          <a href="https://github.com/yourusername" aria-label="GitHub" class="icon">GitHub</a> |
+          <a href="https://linkedin.com/in/yourusername" aria-label="LinkedIn" class="icon">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 John Doe — Built with HTML & CSS</p>
+  </footer>
+
+  <script src="js/web_dev_L1_portfolio.js"></script>
+</body>
+</html>
