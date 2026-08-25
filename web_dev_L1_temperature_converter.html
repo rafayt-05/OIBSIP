@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="web_dev_L1_temperature_converter.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Temperature Converter</h1>
+
+    <label class="field">
+      <span>Enter temperature</span>
+      <input id="tempInput" type="text" placeholder="e.g. 25.0" inputmode="decimal" />
+    </label>
+
+    <label class="field">
+      <span>Input unit</span>
+      <select id="unitSelect">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+        <option value="K">Kelvin (K)</option>
+      </select>
+    </label>
+
+    <div class="actions">
+      <button id="convertBtn">Convert</button>
+    </div>
+
+    <div id="error" class="error" aria-live="polite"></div>
+
+    <section class="results">
+      <div class="result">
+        <div class="label">Celsius</div>
+        <div id="outC">—</div>
+      </div>
+      <div class="result">
+        <div class="label">Fahrenheit</div>
+        <div id="outF">—</div>
+      </div>
+      <div class="result">
+        <div class="label">Kelvin</div>
+        <div id="outK">—</div>
+      </div>
+    </section>
+
+    <footer class="note">Values rounded to 2 decimal places. Absolute-zero violations are reported.</footer>
+  </main>
+
+  <script src="web_dev_L1_temperature_converter.js"></script>
+</body>
+</html>
