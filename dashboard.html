@@ -1,0 +1,12 @@
+<!doctype html>
+{% extends "base.jinja" %}
+{% block title %}Dashboard | Member Portal{% endblock %}
+{% block content %}
+<p class="eyebrow">PRIVATE AREA</p>
+<h2>Welcome, {{ username }}.</h2>
+<p class="muted dashboard-copy">You are signed in and viewing protected content. This page redirects visitors who do not have an active session.</p>
+<div class="status-row"><span class="status-dot"></span> Session active</div>
+<form method="post" action="{{ url_for('logout') }}">
+    <button type="submit" class="secondary-button">Log out</button>
+</form>
+{% endblock %}

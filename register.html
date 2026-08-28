@@ -1,0 +1,22 @@
+<!doctype html>
+{% extends "base.jinja" %}
+{% block title %}Register | Member Portal{% endblock %}
+{% block content %}
+<p class="eyebrow">START HERE</p>
+<h2>Create your account</h2>
+<p class="muted">It only takes a moment to get started.</p>
+<form method="post" class="auth-form">
+    <label for="username">Username</label>
+    <input id="username" name="username" type="text" value="{{ username|default('') }}" autocomplete="username" required>
+
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" value="{{ email|default('') }}" autocomplete="email" required>
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+    <p class="hint">Use at least 8 characters and include one number.</p>
+
+    <button type="submit">Register <span aria-hidden="true">&rarr;</span></button>
+</form>
+<p class="switch-link">Already registered? <a href="{{ url_for('login') }}">Log in</a></p>
+{% endblock %}

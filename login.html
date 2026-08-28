@@ -1,0 +1,18 @@
+<!doctype html>
+{% extends "base.jinja" %}
+{% block title %}Log in | Member Portal{% endblock %}
+{% block content %}
+<p class="eyebrow">WELCOME BACK</p>
+<h2>Log in to your account</h2>
+<p class="muted">Enter your details to continue.</p>
+<form method="post" class="auth-form">
+    <label for="identifier">Username or email</label>
+    <input id="identifier" name="identifier" type="text" value="{{ identifier|default('') }}" autocomplete="username" required>
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+
+    <button type="submit">Log in <span aria-hidden="true">&rarr;</span></button>
+</form>
+<p class="switch-link">New here? <a href="{{ url_for('register') }}">Create an account</a></p>
+{% endblock %}
